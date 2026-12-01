@@ -96,8 +96,8 @@ export default function Home() {
       <header className="navbar">
         <div className="navbar-inner">
           <a href="/" className="brand">
-            <Image src="/websecurex.png" alt="WebCheckX" width={44} height={44} style={{ objectFit: "contain" }} />
-            <span className="brand-text">WebCheckX</span>
+            <Image src="/websecurex.png" alt="WebSecureX" width={44} height={44} style={{ objectFit: "contain" }} />
+            <span className="brand-text">WebSecureX</span>
           </a>
           <span className="navbar-tagline">Free website security auditing tool</span>
         </div>
@@ -111,7 +111,7 @@ export default function Home() {
             <p className="hero-eyebrow">Security Scanner</p>
             <h1 className="hero-h1">Check how secure<br />your website is</h1>
             <p className="hero-desc">
-              Paste any URL and WebCheckX will passively scan for common security misconfigurations — missing headers, weak TLS, DNS spoofing risks, and exposed sensitive files.
+              Paste any URL and WebSecureX will passively scan for common security misconfigurations — missing headers, weak TLS, DNS spoofing risks, and exposed sensitive files.
             </p>
 
             {/* Search */}
@@ -308,7 +308,7 @@ export default function Home() {
         <p>
           Made by <strong>Alisha</strong> during Summer Training at <strong>Cadpoint Computers</strong>
         </p>
-        <p className="footer-copy">© {new Date().getFullYear()} WebCheckX — Passive, non-intrusive security scanning</p>
+        <p className="footer-copy">© {new Date().getFullYear()} WebSecureX — Passive, non-intrusive security scanning</p>
       </footer>
     </div>
   );

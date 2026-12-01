@@ -9,10 +9,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "WebCheckX – Website Security Scanner",
+  title: "WebSecureX – Website Security Scanner",
   description:
-    "Instantly audit your website's security posture with WebCheckX. Check HTTP headers, TLS/SSL, DNS, exposed files, and more — free, fast, and non-intrusive.",
-  keywords: ["website security scanner", "SSL checker", "HTTP headers", "HSTS", "CSP", "WebCheckX"],
+    "Instantly audit your website's security posture with WebSecureX. Check HTTP headers, TLS/SSL, DNS, exposed files, and more — free, fast, and non-intrusive.",
+  keywords: ["website security scanner", "SSL checker", "HTTP headers", "HSTS", "CSP", "WebSecureX"],
   authors: [{ name: "Alisha" }],
 };
 
